@@ -53,6 +53,6 @@ Check a flight by flight number and quickly see its live status, delay, cancella
 
 > Always confirm important changes on the airline's official website or app. Third-party trackers are helpful, but the airline and airport have the final word on gates, boarding and rebooking.
 
-## SA Travel
+## SA Travel & Visa Consultancy
 
-For travel help and updates, visit [SA Travel](https://aftablatif.cv).
+For travel help and updates, visit [SA Travel & Visa Consultancy](https://aftablatif.cv).
