@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flight Status Checker | SA Travel &amp; Visa Consultancy</title>
+<meta name="description" content="Check live flight status by flight number. Free tool by SA Travel &amp; Visa Consultancy — opens live tracking for your flight.">
+<link rel="canonical" href="https://aftablatif.github.io/flight-status-checker/">
+<style>body{margin:0;font-family:system-ui,sans-serif;background:#0b2e25;color:#14312a}header{background:#0b2e25;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;flex-wrap:wrap}header a{color:#f3d27a;text-decoration:none;font-weight:600}main{max-width:700px;margin:auto;padding:18px 14px 40px}h1{color:#fff}.sub{color:#cfe6dc}.card{background:#fff;border-radius:16px;padding:20px;margin:14px 0}label{display:block;font-weight:600;margin:14px 0 6px}input{width:100%;padding:12px;border:1px solid #b9cdc4;border-radius:10px;font-size:16px;box-sizing:border-box}.btn{display:inline-block;background:#0b2e25;color:#f3d27a;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;margin:8px 6px 0 0;border:0;cursor:pointer}.muted{color:#5a6f66;font-size:14px}footer{color:#cfe6dc;text-align:center;padding:18px}footer a{color:#f3d27a}</style></head>
+<body><header><b>SA Travel &amp; Visa Consultancy</b><a href="https://wa.me/923218084550">WhatsApp: 0321 8084550</a></header>
+<main><h1>Flight Status Checker</h1><p class="sub">Enter your flight number to open its live status and tracking.</p>
+<div class="card"><label for="fn">Flight number (example: SV739, PK751, EK615)</label>
+<input id="fn" placeholder="SV739" autocomplete="off">
+<label for="dt">Flight date</label><input type="date" id="dt">
+<div id="links"></div>
+<p class="muted">Live status opens on FlightAware / Google. Always confirm with your airline before leaving for the airport — times can change.</p></div></main>
+<footer>Free tool by <a href="https://aftablatif.cv">SA Travel &amp; Visa Consultancy</a></footer>
+<script>
+var fn=document.getElementById('fn'),dt=document.getElementById('dt'),links=document.getElementById('links');
+dt.value=new Date().toISOString().slice(0,10);
+function go(){var f=fn.value.trim().toUpperCase().replace(/\s+/g,'');if(!f){links.innerHTML='';return}
+links.innerHTML='<a class="btn" target="_blank" rel="noopener" href="https://www.flightaware.com/live/flight/'+encodeURIComponent(f)+'">Live tracking: '+f+'</a>'+
+'<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(f+' flight status '+dt.value)+'">Google flight status</a>'}
+fn.addEventListener('input',go);dt.addEventListener('change',go);
+</script></body></html>
